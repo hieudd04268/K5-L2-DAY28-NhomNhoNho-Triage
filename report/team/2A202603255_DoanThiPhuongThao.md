@@ -1,4 +1,4 @@
-# Báo cáo cá nhân · Day 28
+﻿# Báo cáo cá nhân · Day 28
 
 - **MSSV:** 2A202603255
 - **Họ và tên:** Doãn Thị Phương Thảo
@@ -14,4 +14,5 @@
 
 Tôi đối chiếu trực tiếp hai bản với thẻ công bố: v1 có recall **83,4% (5683/6816)** và IDSW **49**; v2 có recall **79,8% (5438/6816)** và IDSW **94**. Các số gộp khớp công bố. Recall giảm **245 TP**, tương ứng **3,6 điểm phần trăm**, trong khi số lần đổi ID tăng **45**. Cần so cùng giao thức và tính chỉ số gộp bằng tổng tử số, mẫu số của 5 sequence; không lấy trung bình các recall theo sequence.
 
-Phần T3 (cắt lát), phân loại episode và phản biện chéo sẽ được bổ sung sau khi hoàn thành và kiểm chứng kết quả.
+T3: Tôi đã hoàn thành ket-qua/slices.md. Class 5 giảm từ 84,5% (441/522) xuống 44,3% (231/522); lát dưới 8 điểm LiDAR gần như không đổi, từ 8,2% (73/888) xuống 8,0% (71/888). Các lát dùng cùng tập hộp nhãn cho v1 và v2. Phần phân loại episode và phản biện chéo sẽ được bổ sung sau khi thực hiện.
+
