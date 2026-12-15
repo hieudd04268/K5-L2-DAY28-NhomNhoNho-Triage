@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: NhomNhoNho
+- Mã nhóm dùng cho evalkit và giao diện: `NHOMNHONHO`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đinh Đức Hiếu | 2A202603327 | P3 Trưởng sửa nhãn + P5 Điều phối | Giữ giờ, mốc nộp, tag `fixes-d28` và `nop-d28`, quy tắc bảo mật dữ liệu; dẫn T5, giữ `ket-qua/fixes.csv` với bằng chứng LiDAR cho mỗi thao tác; phân loại ~10 episode ở T4 và phản biện chéo ≥ 5 episode |
+| Doãn Thị Phương Thảo | 2A202603255 | P1 Trưởng đánh giá | Dẫn T2–T3, chạy `evalkit`, giữ `ket-qua/metrics_repro.md` và `ket-qua/slices.md` (mọi số có tử số / mẫu số); phân loại ~10 episode ở T4 và phản biện chéo ≥ 5 episode |
+| Ngô Xuân Tùng | 2A202603225 | P2 Trưởng phân loại | Dẫn T4, chia 40 episode, hợp nhất và kiểm 40/40, giữ `ket-qua/triage.json` và `ket-qua/sample40.json`; phân loại ~10 episode và phản biện chéo ≥ 5 episode |
+| Lê Duy Bảo | 2A202603257 | P4 Trưởng báo cáo | Dẫn T6, giữ `report/team/group_report.md` (gồm recall có trọng số theo class), `ket-qua/decision.md`, `ket-qua/present.pdf`; phân loại ~10 episode ở T4 và phản biện chéo ≥ 5 episode |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
